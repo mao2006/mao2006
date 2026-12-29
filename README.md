@@ -1,10 +1,5 @@
 ## 👋 Hi there , I'm mao2006
 
-### ℹ️ Status 
-
-![Status](https://github-readme-stats.vercel.app/api?username=mao2006&show_icons=true&include_all_commits=true&hide_border=true)![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mao2006&layout=compact&hide_border=true)
-
----
 
 ### 🧑‍💻 Used Languages
 
@@ -20,16 +15,6 @@
 
 ---
 
-### 💻 Workspaces 
-
-![CPU](https://img.shields.io/badge/Intel-Core_i9_13970F-0071C5?style=for-the-badge&logo=intel&logoColor=white)
-![GPU](https://img.shields.io/badge/Nvidia-RTX_4060_Laptop-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-
-![VSC](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/Sublime_Text-FF9800?style=for-the-badge&logo=sublime-text&logoColor=white)
-![Chrome](https://img.shields.io/badge/Google_Chrome-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)
-
----
 
 ### 📱 Find Me 
 
